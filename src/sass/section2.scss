@@ -1,0 +1,226 @@
+.specs-section{
+    height: 591px;
+    background-image: url('../images/section2/03-bg-mb.png');
+    background-size: contain;
+    @include image-2x("../images/section2/03-bg-mb@2x.png", contain);
+    @include image-3x("../images/section2/03-bg-mb@3x.png", contain);
+    background-repeat: no-repeat;
+    margin-top: -70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    @media only screen and (min-width:390px){
+        height: 600px;
+    }
+    @media only screen and (min-width:400px){
+        height: 650px;
+    }
+    @media only screen and (min-width:435px){
+        background-size: cover;
+    }
+    @media only screen and (min-width:450px){
+        background-image: url('../images/section2/03-bg-tb.png');
+        @include image-2x("../images/section2/03-bg-tb@2x.png", cover);
+        @include image-3x("../images/section2/03-bg-tb@3x.png", cover);
+        background-repeat: no-repeat;
+        height: 700px;
+    }
+    @media only screen and (min-width:600px){
+        height: 1237px;
+    }
+    @media only screen and (min-width:$sm){
+        height: 1237px;
+        background-image: url('../images/section2/03-bg-tb.png');
+        background-size: contain;
+        @include image-2x("../images/section2/03-bg-tb@2x.png", contain);
+        @include image-3x("../images/section2/03-bg-tb@3x.png", contain);
+        background-repeat: no-repeat;
+        margin-top: -180px;
+    }
+    @media only screen and (min-width:600px){
+        background-size: cover;
+    }
+    @media only screen and (min-width:1000px){
+        height: 675px;
+        background-image: url('../images/section2/03-bg-dt.png');
+        background-size: contain;
+        @include image-2x("../images/section2/03-bg-dt@2x.png", contain);
+        @include image-3x("../images/section2/03-bg-dt@3x.png", contain);
+        background-repeat: no-repeat;
+        margin-top: -135px;
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+    @media only screen and (min-width:1000px){
+        margin-top: 0px;
+    }
+    @media only screen and (min-width:$lg){
+        height: 675px;
+        background-image: url('../images/section2/03-bg-dt.png');
+        background-size: contain;
+        @include image-2x("../images/section2/03-bg-dt@2x.png", contain);
+        @include image-3x("../images/section2/03-bg-dt@3x.png", contain);
+        background-repeat: no-repeat;
+        margin-top: -135px;
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+
+    &__upper{
+        @media only screen and (min-width:1000px){
+            background-image: url('../images/section2/chip-glow-dt.png');
+            background-size: contain;
+            @include image-2x("../images/section2/chip-glow-dt@2x.png", cover);
+            @include image-3x("../images/section2/chip-glow-dt@3x.png", cover);
+            background-repeat: no-repeat;
+            background-position-x: left;
+            position: absolute;
+            right: -100px;
+            z-index: 1;
+        }
+        @media only screen and (min-width:$lg){
+            background-image: url('../images/section2/chip-glow-dt.png');
+            background-size: contain;
+            @include image-2x("../images/section2/chip-glow-dt@2x.png", cover);
+            @include image-3x("../images/section2/chip-glow-dt@3x.png", cover);
+            background-repeat: no-repeat;
+            background-position-x: left;
+            position: absolute;
+            z-index: 1;
+        }
+    }
+
+    &__specInfo{
+        height: 263px;
+        min-width: 341px;
+        max-width: 341px;
+        background-image: url('../images/section2/03-bg-specs-mb.png');
+        background-size: contain;
+        @include image-2x("../images/section2/03-bg-specs-mb@2x.png", cover);
+        @include image-3x("../images/section2/03-bg-specs-mb@3x.png", cover);
+        background-repeat: no-repeat;
+        margin-top: -60px;
+        align-self: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        @media only screen and (min-width:600px){
+            max-width: unset;
+            height: 500px;
+            width: 95%;
+            margin-top: -200px;
+            background-image: url('../images/section2/03-bg-specs-tb.png');
+            background-size: cover;
+            @include image-2x("../images/section2/03-bg-specs-tb@2x.png", cover);
+            @include image-3x("../images/section2/03-bg-specs-tb@3x.png", cover);
+            background-repeat: no-repeat;
+        }
+        @media only screen and (min-width:$sm){
+            height: 500px;
+            width: 724px;
+            margin-top: -200px;
+            background-image: url('../images/section2/03-bg-specs-tb.png');
+            background-size: contain;
+            @include image-2x("../images/section2/03-bg-specs-tb@2x.png", cover);
+            @include image-3x("../images/section2/03-bg-specs-tb@3x.png", cover);
+            background-repeat: no-repeat;
+        }
+        @media only screen and (min-width:1000px){
+            height: 380px;
+            width: 95%;
+            margin-top: 0px;
+            background-image: url('../images/section2/text-container-bg-dt.png');
+            background-size: cover;
+            @include image-2x("../images/section2/text-container-bg-dt@2x.png", cover);
+            @include image-3x("../images/section2/text-container-bg-dt@3x.png", cover);
+            background-repeat: no-repeat;
+            padding-left: 40px;
+        }
+        @media only screen and (min-width:$lg){
+            height: 380px;
+            width: 1292px;
+            margin-top: 0px;
+            background-image: url('../images/section2/text-container-bg-dt.png');
+            background-size: contain;
+            @include image-2x("../images/section2/text-container-bg-dt@2x.png", cover);
+            @include image-3x("../images/section2/text-container-bg-dt@3x.png", cover);
+            background-repeat: no-repeat;
+            padding-left: 40px;
+        }
+
+        &__list{
+            max-width: 92%;
+            @media only screen and (min-width:360px){
+                max-width: 95%;
+            }
+            @media only screen and (min-width:600px){
+                max-width: unset;
+                width: 95%;
+            }
+            @media only screen and (min-width:1000px){
+                max-width: unset;
+                width: unset;
+            }
+            @media only screen and (min-width:$sm){
+                max-height: 400px;
+            }
+
+            .specListItem{
+                font-family: $fuente-principal;
+                font-weight: 300;
+                font-size: 14px;
+                line-height: 24px;
+                letter-spacing: -0.21px;
+                @media only screen and (min-width:600px){
+                    font-size: 28px;
+                    line-height: 45px;
+                    width: 95%;
+                    position: relative;
+                    z-index: 3;
+                }
+                @media only screen and (min-width:$sm){
+                    font-size: 28px;
+                    line-height: 45px;
+                    width: 656px;
+                }
+                @media only screen and (min-width:1000px){
+                    font-size: 24px;
+                    line-height: 40px;
+                    width: 720px;
+                    display: inline-flex;
+                    justify-content: space-between;
+                }
+                @media only screen and (min-width:$lg){
+                    font-size: 24px;
+                    line-height: 40px;
+                    width: 845px;
+                    display: inline-flex;
+                    justify-content: space-between;
+                }
+
+                .listEm{
+                    font-family: $fuente-principal;
+                    font-weight: 700;
+                    font-size: 14px;
+                    line-height: 24px;
+                    letter-spacing: -0.21px;
+                    @media only screen and (min-width:600px){
+                        font-size: 28px;
+                        line-height: 45px;
+                    }
+                    @media only screen and (min-width:$sm){
+                        font-size: 28px;
+                        line-height: 45px;
+                    }
+                    @media only screen and (min-width:1000px){
+                        font-size: 24px;
+                        line-height: 40px;
+                        text-align: left;
+                        width: 300px;
+                        z-index: 2;
+                    }
+                }
+            }
+        }
+    }
+}

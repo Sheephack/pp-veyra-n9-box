@@ -1,0 +1,13 @@
+{
+  "name": "pp-veyra-n9-box",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive product page for the Veyra Meridian N9, Box Edition",
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "devDependencies": {
+    "sass": "1.108.2",
+    "webpack": "5.113.0"
+  }
+}
